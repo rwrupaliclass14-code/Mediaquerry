@@ -1,0 +1,181 @@
+@media (max-width:1200px) {
+
+    .container {
+        max-width: 100%;
+    }
+
+    .category {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .milk-box {
+
+        gap: 20px;
+    }
+
+    .blog-box-1 {
+        width: 30%;
+    }
+
+    .foot-data {
+        width: 90%;
+    }
+}
+
+
+/* =========================
+   Tablet (768px - 1023px)
+========================= */
+@media screen and (max-width:1023px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav .col2 {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .shop-btn {
+        position: static;
+        margin: 40px;
+    }
+
+    .category {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .blog-box-1 img h4 p {
+        width: 20%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .foot-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .foot-data {
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width:768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h4 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    nav .col2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        min-height: 60vh;
+        background-position: center;
+    }
+
+    .category {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .black-effect img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+    }
+
+    .milk-box {
+        overflow-x: auto;
+        gap: 15px;
+    }
+
+    .milk-box-1 {
+        width: 250px;
+        flex-shrink: 0;
+    }
+
+    section3 .d-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .blog-box-1 {
+        width: 90%;
+        margin: 15px 0;
+    }
+
+    .blog-box-1 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .foot-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .foot-data {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:480px) {
+
+    nav img {
+        height: 70px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h4 {
+        font-size: 15px;
+    }
+
+    .shop-btn {
+        width: 120px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .milk-box-1 {
+        width: 220px;
+    }
+
+    .buy-btn {
+        padding: 8px 15px;
+    }
+
+    .foot-data h4 {
+        font-size: 14px;
+    }
+}

@@ -23,36 +23,7 @@ body {
     align-items: center;
 }
 
-/*@media (min-width: 576px) {
-    .container {
-        width: 100%;
-    }
-}
 
-@media (min-width: 576px) {
-    .container {
-        width: 540px;
-    }
-}
-
-@media (min-width: 768px) {
-    .container {
-        width: 720px;
-    }
-}
-
-@media (min-width: 992px) {
-    .container {
-        width: 960px;
-    }
-}
-
-@media (min-width: 1400px) {
-    .container {
-        width: 1140px;
-    }
-}
-    */
 
 .col {
     width: 100%;
@@ -135,12 +106,20 @@ a {
     color: rgb(213, 208, 208);
 }
 
+.white-l {
+    color: #EACDBD;
+}
+
 .white {
     color: white;
 }
 
+.bg-black {
+    background-color: rgb(63, 23, 23);
+}
+
 .font-size-s {
-    font-size: 12px;
+    font-size: 16px;
 }
 
 .font-bold {
@@ -172,6 +151,10 @@ section {
 section1,
 section2,
 section3 {
+    width: 100%;
+}
+
+footer {
     width: 100%;
 }
 
@@ -279,8 +262,7 @@ section3 {
     margin: 10px;
 }
 
-.milk-box-1,
-.blog-box-1 {
+.milk-box-1 {
     background-color: #D2B5A5;
     margin: 20px;
     padding: 20px 24px;
@@ -291,12 +273,62 @@ section3 {
     height: 310px;
 }
 
-.foot-section {
-    height: 40%;
-    background-color: rgb(61, 23, 23);
+.blog-box-1 {
+    background-color: #D2B5A5;
+    margin: 20px;
+    padding: 20px 24px;
+    gap: 10px;
+    border-radius: 35px;
+    flex-shrink: 0;
+    width: 280px;
+    height: 350px;
 }
 
-.hr {
+.foot-section {
+    width: 100%;
+}
+
+.hr-f {
+    background-color: white;
+    margin-top: 20px;
+    width: 80%;
+    padding: 1px;
+}
+
+.foot-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+.footer-col h4 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #bcbcbc;
+    transition: .3s;
+}
+
+.footer-col ul li a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+.foot-data {
     width: 70%;
-    border: 2px solid white;
+    padding: 5px;
+    margin-bottom: 10px;
+    background: linear-gradient(to left, #564B49, #7D6559);
+    ;
 }
